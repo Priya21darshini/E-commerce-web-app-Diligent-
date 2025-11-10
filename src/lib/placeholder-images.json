@@ -1,0 +1,52 @@
+{
+  "placeholderImages": [
+    {
+      "id": "modern-chair",
+      "description": "A modern minimalist chair.",
+      "imageUrl": "https://images.unsplash.com/photo-1762008985368-d39df07225fa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bW9kZXJuJTIwY2hhaXJ8ZW58MHx8fHwxNzYyNjU3MjQ3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "modern chair"
+    },
+    {
+      "id": "ceramic-vase",
+      "description": "A handcrafted ceramic vase.",
+      "imageUrl": "https://images.unsplash.com/photo-1631125915732-b98f8774f675?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjZXJhbWljJTIwdmFzZXxlbnwwfHx8fDE3NjI2OTI4NDd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ceramic vase"
+    },
+    {
+      "id": "leather-wallet",
+      "description": "A genuine leather wallet.",
+      "imageUrl": "https://images.unsplash.com/photo-1629958513881-a086d21383cd?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsZWF0aGVyJTIwd2FsbGV0fGVufDB8fHx8MTc2MjcwOTk2Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "leather wallet"
+    },
+    {
+      "id": "smart-watch",
+      "description": "A sleek and modern smart watch.",
+      "imageUrl": "https://images.unsplash.com/photo-1551816230-ef5deaed4a26?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzbWFydCUyMHdhdGNofGVufDB8fHx8MTc2MjcwOTQxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "smart watch"
+    },
+    {
+      "id": "wireless-headphones",
+      "description": "Noise-cancelling wireless headphones.",
+      "imageUrl": "https://images.unsplash.com/photo-1612465289702-7c84b5258fde?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx3aXJlbGVzcyUyMGhlYWRwaG9uZXN8ZW58MHx8fHwxNzYyNzQzMTM3fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wireless headphones"
+    },
+    {
+      "id": "minimalist-lamp",
+      "description": "A minimalist desk lamp.",
+      "imageUrl": "https://images.unsplash.com/photo-1621447980929-6638614633c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxkZXNrJTIwbGFtcHxlbnwwfHx8fDE3NjI2NjM3OTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "desk lamp"
+    },
+    {
+      "id": "bamboo-keyboard",
+      "description": "An eco-friendly bamboo keyboard.",
+      "imageUrl": "https://images.unsplash.com/photo-1675151637366-38ba9bb92f5a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxiYW1ib28lMjBrZXlib2FyZHxlbnwwfHx8fDE3NjI3NjMyOTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "bamboo keyboard"
+    },
+    {
+      "id": "travel-mug",
+      "description": "An insulated stainless steel travel mug.",
+      "imageUrl": "https://images.unsplash.com/photo-1642698043776-a8e3585b48c5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx0cmF2ZWwlMjBtdWd8ZW58MHx8fHwxNzYyNzAzMDIyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "travel mug"
+    }
+  ]
+}
